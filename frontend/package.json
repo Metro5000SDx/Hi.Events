@@ -36,7 +36,7 @@
     "@mantine/nprogress": "^8.0.1",
     "@mantine/tiptap": "^8.0.1",
     "@react-pdf/renderer": "^3.3.4",
-    "@react-router/node": "^7.1.5",
+    "@react-router/node": "^7.9.4",
     "@remix-run/node": "^2.16.8",
     "@stripe/react-stripe-js": "^2.1.1",
     "@stripe/stripe-js": "^1.54.1",
